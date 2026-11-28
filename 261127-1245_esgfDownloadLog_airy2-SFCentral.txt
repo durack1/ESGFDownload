@@ -1,0 +1,105 @@
+(base) airy2:ESGFDownload paully$ date
+Fri Nov 27 11:33:25 AWST 2026
+(base) airy2:ESGFDownload paully$ python esgfDownloadLog.py 
+Collecting run/host diagnostics ...
+  system: macOS 15.8.3 | arm64 | Python 3.12.12 (CPython) | OpenSSL 3.6.5 29 Sep 2026
+  origin: airy2.local | Perth, Australia | SUPERLOOP AUSTRALIA PTY LTD | 125.253.9.1 [ipwho.is]
+
+=== BSC_1GB ===
+  diagnostics for esgf.bsc.es (traceroute=on) ...
+  2026-11-27 11:34:28
+  BSC_1GB              [############################] 100.0%  1.2GB/1.2GB  8.55MB/s  ETA 00:00  
+  2026-11-27 11:37:06
+  status=verified  bytes=1341138713  resumes=0  stalls=0  avg=8.22 MB/s  sha_match=True
+  logged -> 20261127T113329_esgf_results.json / 20261127T113329_esgf_results.csv
+
+=== CEDA_1GB ===
+  diagnostics for esgf.ceda.ac.uk (traceroute=on) ...
+  2026-11-27 11:37:09
+  CEDA_1GB             [############################] 100.0%  1.0GB/1.0GB  6.06MB/s  ETA 00:00  
+  2026-11-27 11:46:31
+  status=verified  bytes=1110603079  resumes=0  stalls=0  avg=1.89 MB/s  sha_match=True
+  logged -> 20261127T113329_esgf_results.json / 20261127T113329_esgf_results.csv
+
+=== DKRZ_1GB ===
+  diagnostics for esgf3.dkrz.de (traceroute=on) ...
+  2026-11-27 11:47:33
+  DKRZ_1GB             [#######---------------------]  25.8%  273.7MB/1.0GB  0.01MB/s  ETA 14:08
+  DKRZ_1GB             [##########------------------]  38.4%  407.2MB/1.0GB  0.02MB/s  ETA 8:23:
+  DKRZ_1GB             [############################] 100.0%  1.0GB/1.0GB  8.93MB/s  ETA 00:00  
+  2026-11-27 11:52:31
+  status=verified  bytes=1110603079  resumes=2  stalls=0  avg=3.629 MB/s  sha_match=True
+  logged -> 20261127T113329_esgf_results.json / 20261127T113329_esgf_results.csv
+
+=== IPSL_1GB ===
+  diagnostics for vesg.ipsl.upmc.fr (traceroute=on) ...
+  2026-11-27 11:53:30
+  IPSL_1GB             [############################] 100.0%  1.3GB/1.3GB  5.25MB/s  ETA 00:00  
+  2026-11-27 11:58:16
+  status=verified  bytes=1384821748  resumes=0  stalls=0  avg=4.657 MB/s  sha_match=True
+  logged -> 20261127T113329_esgf_results.json / 20261127T113329_esgf_results.csv
+
+=== NCI_1GB ===
+  diagnostics for esgf.nci.org.au (traceroute=on) ...
+  2026-11-27 11:59:13
+  NCI_1GB              [#####-----------------------]  18.4%  194.5MB/1.0GB  0.93MB/s  ETA 15:33
+  NCI_1GB              [#####-----------------------]  19.0%  200.7MB/1.0GB  1.41MB/s  ETA 10:06
+  NCI_1GB              [#####-----------------------]  20.0%  212.3MB/1.0GB  3.94MB/s  ETA 03:34
+  NCI_1GB              [#####-----------------------]  20.3%  214.9MB/1.0GB  1.39MB/s  ETA 10:05
+  12:03:38  TimeoutError; retrying in 16s (attempt 4, 214.9MB so far)
+  NCI_1GB              [#############---------------]  49.4%  522.8MB/1.0GB  1.08MB/s  ETA 08:17
+  NCI_1GB              [#############---------------]  49.9%  528.5MB/1.0GB  1.04MB/s  ETA 08:29
+  NCI_1GB              [##############--------------]  50.8%  537.9MB/1.0GB  0.33MB/s  ETA 26:17
+  12:09:03  RuntimeError; retrying in 60s (attempt 8, 537.9MB so far)
+  NCI_1GB              [######################------]  80.5%  852.6MB/1.0GB  0.86MB/s  ETA 03:59
+  NCI_1GB              [######################------]  80.9%  856.3MB/1.0GB  0.58MB/s  ETA 05:48
+  NCI_1GB              [######################------]  81.3%  860.8MB/1.0GB  0.11MB/s  ETA 29:03
+  12:16:47  TimeoutError; retrying in 60s (attempt 11, 860.8MB so far)
+  NCI_1GB              [############################] 100.0%  1.0GB/1.0GB  1.87MB/s  ETA 00:00  
+  2026-11-27 12:20:33
+  status=verified  bytes=1110603079  resumes=11  stalls=2  avg=0.931 MB/s  sha_match=True
+  logged -> 20261127T113329_esgf_results.json / 20261127T113329_esgf_results.csv
+
+=== NORESG_1GB ===
+  diagnostics for noresg.nird.sigma2.no (traceroute=on) ...
+  2026-11-27 12:20:36
+  NORESG_1GB           [############################] 100.0%  1.2GB/1.2GB  16.63MB/s  ETA 00:00 
+  2026-11-27 12:22:16
+  status=verified  bytes=1249487683  resumes=0  stalls=0  avg=12.035 MB/s  sha_match=True
+  logged -> 20261127T113329_esgf_results.json / 20261127T113329_esgf_results.csv
+
+=== LIU_1GB ===
+  diagnostics for esg-dn1.nsc.liu.se (traceroute=on) ...
+  2026-11-27 12:22:18
+  LIU_1GB              [############################] 100.0%  1.6GB/1.6GB  10.97MB/s  ETA 00:00 
+  2026-11-27 12:26:59
+  status=verified  bytes=1692839176  resumes=0  stalls=0  avg=5.761 MB/s  sha_match=True
+  logged -> 20261127T113329_esgf_results.json / 20261127T113329_esgf_results.csv
+
+=== ORNL_1GB ===
+  diagnostics for esgf-node.ornl.gov (traceroute=on) ...
+  2026-11-27 12:27:01
+  ORNL_1GB             [############################] 100.0%  1.0GB/1.0GB  1.18MB/s  ETA 00:00  
+  2026-11-27 12:43:34
+  status=verified  bytes=1110603079  resumes=0  stalls=0  avg=1.068 MB/s  sha_match=True
+  logged -> 20261127T113329_esgf_results.json / 20261127T113329_esgf_results.csv
+
+=== ANL-GLOBUS_1GB ===
+  diagnostics for g-52ba3.fd635.8443.data.globus.org (traceroute=on) ...
+  2026-11-27 12:43:36
+  ANL-GLOBUS_1GB       1.0GB (size unknown)  15.32MB/s                                          
+  2026-11-27 12:44:50
+  status=verified  bytes=1110603079  resumes=0  stalls=0  avg=14.777 MB/s  sha_match=True
+  logged -> 20261127T113329_esgf_results.json / 20261127T113329_esgf_results.csv
+
+=== NERSC-GLOBUS_1GB ===
+  diagnostics for g-eba899.6b7bd8.0ec8.data.globus.org (traceroute=on) ...
+  2026-11-27 12:44:51
+  NERSC-GLOBUS_1GB     1.0GB (size unknown)  18.70MB/s                                          
+  2026-11-27 12:45:59
+  status=verified  bytes=1110603079  resumes=0  stalls=0  avg=16.108 MB/s  sha_match=True
+  logged -> 20261127T113329_esgf_results.json / 20261127T113329_esgf_results.csv
+
+Wrote:
+  /Users/paully/sync/git/ESGFDownload/20261127T113329_esgf_results.json
+  /Users/paully/sync/git/ESGFDownload/20261127T113329_esgf_results.csv
