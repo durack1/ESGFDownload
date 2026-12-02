@@ -38,6 +38,10 @@ PJD 10 Jul 2026 - take 2, deal with 403 error (NCI)
 PJD 22 Jul 2026 - add platform tracking; macOS vs Win vs Linux downloads
                   macOS downloads have been alot faster.
 PJD 22 Jul 2026 - add geolocation info from IP address.
+PJD  2 Dec 2026 - a redirect to a non-https location (IPSL: vesg.ipsl.upmc.fr
+                  -> http://esgf.ipsl.fr) or any unexpected error now fails
+                  that target and the run continues, rather than ending the
+                  run with a traceback.
 
 TODO: add additional nodes - dataset counts below targeting
 experiment_id = historical
@@ -1177,6 +1181,14 @@ def request_with_redirects(url, headers, timeout, max_redirects=MAX_REDIRECTS,
             if location.startswith("/"):
                 p = urlsplit(current)
                 location = f"{p.scheme}://{p.netloc}{location}"
+            # Only https is followed. A node that sends us to plain http (or
+            # nowhere) has moved or is misconfigured; retrying gives the same
+            # answer, so report it instead of looping.
+            if urlsplit(location).scheme != "https":
+                raise UnsupportedRedirect(
+                    f"HTTP {resp.status} from {urlsplit(current).hostname} "
+                    f"redirects to a non-https location: {location!r}",
+                    redirect_chain)
             current = location
             continue
 
@@ -1187,6 +1199,14 @@ def request_with_redirects(url, headers, timeout, max_redirects=MAX_REDIRECTS,
 
 class AuthRequired(Exception):
     pass
+
+
+class UnsupportedRedirect(Exception):
+    """A redirect we will not follow (non-https or empty Location)."""
+
+    def __init__(self, message, redirect_chain=None):
+        super().__init__(message)
+        self.redirect_chain = redirect_chain or []
 
 
 # --------------------------------------------------------------------------- #
@@ -1504,6 +1524,16 @@ def download_target(target, tmp_dir, progress_path=None):
             _cleanup(tmp_path)
             return result
 
+        except UnsupportedRedirect as e:
+            # Permanent for this URL: record it and move to the next target.
+            result["redirect_chain"] = e.redirect_chain
+            result["errors"].append(
+                f"attempt {result['attempts']}: unsupported redirect: {e}")
+            log_progress("unsupported_redirect", attempt=result["attempts"],
+                         error=str(e), downloaded_bytes=downloaded)
+            notify(f"{label}: {e}; skipping this target")
+            break
+
         except (
             socket.timeout,
             TimeoutError,
@@ -1568,6 +1598,19 @@ def download_target(target, tmp_dir, progress_path=None):
                 continue  # loop-top guard will abort cleanly
             time.sleep(min(backoff, remaining))
             continue
+
+        except Exception as e:  # noqa: BLE001
+            # Anything not anticipated above (a malformed URL or header, a
+            # bug). One target must never take the rest of the run with it:
+            # record what happened and move on.
+            msg = (f"attempt {result['attempts']}: unexpected "
+                   f"{type(e).__name__}: {e}")
+            result["errors"].append(msg)
+            log_progress("unexpected_error", attempt=result["attempts"],
+                         error=msg, downloaded_bytes=downloaded)
+            notify(f"{label}: unexpected {type(e).__name__}: {e}; "
+                   "skipping this target")
+            break
         finally:
             watchdog.disarm()
 
