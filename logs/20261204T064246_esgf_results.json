@@ -1,0 +1,2955 @@
+{
+  "run_started": "2026-12-03T19:42:46.708760+00:00",
+  "platform": "macOS-15.8.3-arm64-arm-64bit-Mach-O",
+  "python": "3.14.10",
+  "config": {
+    "chunk_size": 1048576,
+    "max_attempts": 100,
+    "connect_timeout": 30.0,
+    "read_timeout": 60.0,
+    "low_speed_bps": 10000,
+    "low_speed_window_s": 60.0,
+    "offline_timeout_s": 300.0,
+    "dns_timeout": 15.0,
+    "per_file_deadline_s": 1800.0,
+    "max_consecutive_fails": 6,
+    "per_attempt_hard_cap_s": 180.0,
+    "isp_lookup": false,
+    "traceroute": true,
+    "geolocate_origin": true
+  },
+  "run_diagnostics": {
+    "origin": {
+      "hostname": "airy2.local",
+      "fqdn": "1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa",
+      "username": "paully",
+      "local_ips": [
+        "10.2.15.101",
+        "fe80::1",
+        "fe80::867:91fa:f21f:a156"
+      ],
+      "timezone": "AEDT (UTC+11:00)",
+      "geo": {
+        "public_ip": "123.254.123.18",
+        "country": "Australia",
+        "country_code": "AU",
+        "region": "New South Wales",
+        "city": "Sydney",
+        "latitude": -33.867855,
+        "longitude": 151.2073186,
+        "isp": "Broadband Solutions Pty Ltd",
+        "org": "Broadband Solutions Pty Ltd",
+        "asn": "AS45780",
+        "_provider": "ipwho.is"
+      }
+    },
+    "hostname": "airy2.local",
+    "platform_details": {
+      "os_description": "macOS 15.8.3",
+      "system": "Darwin",
+      "release": "24.6.0",
+      "version": "Darwin Kernel Version 24.6.0: Sun Oct 11 23:41:01 PDT 2026; root:xnu-11417.140.69.713.47~2/RELEASE_ARM64_T8103",
+      "machine": "arm64",
+      "processor": "arm",
+      "architecture": "64bit",
+      "platform_raw": "macOS-15.8.3-arm64-arm-64bit-Mach-O",
+      "python_version": "3.14.10",
+      "python_implementation": "CPython",
+      "python_compiler": "Clang 20.1.8 ",
+      "python_build": "main Oct 26 2026 11:32:16",
+      "libraries": {
+        "openssl": "OpenSSL 3.6.5 29 Sep 2026",
+        "zlib": "1.3.2",
+        "ssl_module": "3.6.0"
+      }
+    },
+    "platform": "macOS-15.8.3-arm64-arm-64bit-Mach-O",
+    "system": "Darwin",
+    "release": "24.6.0",
+    "machine": "arm64",
+    "processor": "arm",
+    "python_version": "3.14.10",
+    "python_build": "main Oct 26 2026 11:32:16",
+    "local_ip": "10.2.15.101",
+    "public_ip": null,
+    "isp_lookup_enabled": false,
+    "local_isp": null
+  },
+  "host_diagnostics": {
+    "esgf.bsc.es": {
+      "host": "esgf.bsc.es",
+      "resolved_ips": [
+        "84.88.53.197"
+      ],
+      "reverse_dns": "esgf.bsc.es",
+      "dest_isp": null,
+      "dest_geo": {
+        "public_ip": "84.88.53.197",
+        "country": "Spain",
+        "country_code": "ES",
+        "region": "Catalunya",
+        "city": "Barcelona",
+        "latitude": 41.3887862,
+        "longitude": 2.1589886,
+        "isp": "Consorci de Serveis Universitaris de Catalunya",
+        "org": "Consorci de Serveis Universitaris de Catalunya",
+        "asn": "AS13041",
+        "_provider": "ipwho.is"
+      },
+      "traceroute": {
+        "tool": "traceroute",
+        "hop_count": 30,
+        "status": "ok",
+        "raw": "1  10.2.0.1  4.889 ms\n 2  2.2.2.1  4.896 ms\n 3  123.254.123.17  4.852 ms\n 4  172.16.98.121  4.399 ms\n 5  172.28.1.49  5.932 ms\n 6  114.31.200.9  5.984 ms\n 7  114.31.192.42  99.348 ms\n 8  103.1.77.14  97.349 ms\n 9  103.1.76.147  97.330 ms\n10  103.1.77.97  98.190 ms\n11  114.31.206.51  97.527 ms\n12  *\n13  87.245.233.191  254.681 ms\n14  *\n15  130.206.214.98  262.061 ms\n16  *\n17  *\n18  *\n19  *\n20  *\n21  *\n22  *\n23  *\n24  *\n25  *\n26  *\n27  *\n28  *\n29  *\n30  *\ntraceroute to esgf.bsc.es (84.88.53.197), 30 hops max, 40 byte packets"
+      }
+    },
+    "esgf.ceda.ac.uk": {
+      "host": "esgf.ceda.ac.uk",
+      "resolved_ips": [
+        "130.246.1.20"
+      ],
+      "reverse_dns": "prod-k8s-proxy.jc.rl.ac.uk",
+      "dest_isp": null,
+      "dest_geo": {
+        "public_ip": "130.246.1.20",
+        "country": "United Kingdom",
+        "country_code": "GB",
+        "region": "England",
+        "city": "Wantage",
+        "latitude": 51.5884626,
+        "longitude": -1.4256455,
+        "isp": "Jisc Services Limited",
+        "org": "Science Technology Facilities Council",
+        "asn": "AS786",
+        "_provider": "ipwho.is"
+      },
+      "traceroute": {
+        "tool": "traceroute",
+        "hop_count": 18,
+        "status": "ok",
+        "raw": "1  10.2.0.1  4.031 ms\n 2  2.2.2.1  4.346 ms\n 3  123.254.123.17  4.120 ms\n 4  172.16.98.121  4.699 ms\n 5  172.28.1.1  6.262 ms\n 6  163.47.50.89  8.297 ms\n 7  103.30.217.70  97.697 ms\n 8  103.30.217.207  141.823 ms\n 9  103.30.216.43  98.714 ms\n10  103.30.218.216  97.895 ms\n11  146.97.35.169  334.966 ms\n12  146.97.33.62  272.781 ms\n13  146.97.33.5  268.987 ms\n14  146.97.41.34  273.047 ms\n15  *\n16  *\n17  *\n18  130.246.1.20  272.866 ms !X\ntraceroute to prod-k8s-proxy.jc.rl.ac.uk (130.246.1.20), 30 hops max, 40 byte packets"
+      }
+    },
+    "esgf3.dkrz.de": {
+      "host": "esgf3.dkrz.de",
+      "resolved_ips": [
+        "136.172.32.139"
+      ],
+      "reverse_dns": "esgf-fs1.cloud.dkrz.de",
+      "dest_isp": null,
+      "dest_geo": {
+        "public_ip": "136.172.32.139",
+        "country": "Germany",
+        "country_code": "DE",
+        "region": "Free and Hanseatic City of Hamburg",
+        "city": "Hamburg",
+        "latitude": 53.550725,
+        "longitude": 9.9930209,
+        "isp": "Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.",
+        "org": "Deutsches Klimarechenzentrum GmbH",
+        "asn": "AS680",
+        "_provider": "ipwho.is"
+      },
+      "traceroute": {
+        "tool": "traceroute",
+        "hop_count": 30,
+        "status": "ok",
+        "raw": "1  10.2.0.1  4.875 ms\n 2  2.2.2.1  3.600 ms\n 3  123.254.123.17  4.184 ms\n 4  172.16.98.121  5.591 ms\n 5  172.28.1.1  5.698 ms\n 6  163.47.50.89  9.309 ms\n 7  103.30.217.70  267.869 ms\n 8  103.30.217.207  444.301 ms\n 9  103.30.216.43  267.929 ms\n10  103.30.218.216  268.310 ms\n11  103.30.216.61  267.843 ms\n12  103.30.216.97  267.962 ms\n13  103.30.218.19  265.319 ms\n14  80.249.214.66  280.912 ms\n15  188.1.144.225  298.217 ms\n16  188.1.144.109  296.631 ms\n17  *\n18  *\n19  *\n20  *\n21  *\n22  *\n23  *\n24  *\n25  *\n26  *\n27  *\n28  *\n29  *\n30  *\ntraceroute to esgf-fs1.cloud.dkrz.de (136.172.32.139), 30 hops max, 40 byte packets"
+      }
+    },
+    "vesg.ipsl.upmc.fr": {
+      "host": "vesg.ipsl.upmc.fr",
+      "resolved_ips": [
+        "134.157.170.151"
+      ],
+      "reverse_dns": "web-proxy1-mod.ipsl.fr",
+      "dest_isp": null,
+      "dest_geo": {
+        "public_ip": "134.157.170.151",
+        "country": "France",
+        "country_code": "FR",
+        "region": "Ile-de-France",
+        "city": "Paris",
+        "latitude": 48.8534127,
+        "longitude": 2.3488107,
+        "isp": "Renater",
+        "org": "Universite Pierre et Marie Curie",
+        "asn": "AS1307",
+        "_provider": "ipwho.is"
+      },
+      "traceroute": {
+        "tool": "traceroute",
+        "hop_count": 30,
+        "status": "ok",
+        "raw": "1  10.2.0.1  4.836 ms\n 2  2.2.2.1  3.408 ms\n 3  123.254.123.17  3.420 ms\n 4  172.16.98.121  5.418 ms\n 5  172.28.1.1  6.149 ms\n 6  163.47.50.89  5.486 ms\n 7  103.30.217.70  141.493 ms\n 8  103.30.217.207  142.494 ms\n 9  103.30.217.164  138.960 ms\n10  103.30.216.11  145.987 ms\n11  103.30.216.183  147.571 ms\n12  *\n13  89.149.143.161  148.551 ms\n14  89.221.35.198  510.306 ms\n15  195.22.210.95  493.515 ms\n16  213.144.183.207  886.707 ms\n17  *\n18  193.55.206.173  611.427 ms\n19  195.221.127.182  538.533 ms\n20  134.157.167.21  513.599 ms\n21  *\n22  *\n23  *\n24  *\n25  *\n26  *\n27  *\n28  *\n29  *\n30  *\ntraceroute to web-proxy1-mod.ipsl.fr (134.157.170.151), 30 hops max, 40 byte packets"
+      }
+    },
+    "esgf.nci.org.au": {
+      "host": "esgf.nci.org.au",
+      "resolved_ips": [
+        "130.56.243.38"
+      ],
+      "reverse_dns": "esgf.nci.org.au",
+      "dest_isp": null,
+      "dest_geo": {
+        "public_ip": "130.56.243.38",
+        "country": "Australia",
+        "country_code": "AU",
+        "region": "Australian Capital Territory",
+        "city": "Canberra",
+        "latitude": -35.2834634,
+        "longitude": 149.1280674,
+        "isp": "Australian Academic and Research Network",
+        "org": "Australian National University",
+        "asn": "AS7575",
+        "_provider": "ipwho.is"
+      },
+      "traceroute": {
+        "tool": "traceroute",
+        "hop_count": 30,
+        "status": "ok",
+        "raw": "1  10.2.0.1  5.843 ms\n 2  2.2.2.1  94.445 ms\n 3  123.254.123.17  6.249 ms\n 4  172.16.98.121  5.045 ms\n 5  172.28.1.49  5.702 ms\n 6  103.26.68.160  4.353 ms\n 7  10.65.2.14  9.541 ms\n 8  138.44.161.201  12.447 ms\n 9  130.56.243.38  12.338 ms\n10  *\n11  *\n12  *\n13  *\n14  *\n15  *\n16  *\n17  *\n18  *\n19  *\n20  *\n21  *\n22  *\n23  *\n24  *\n25  *\n26  *\n27  *\n28  *\n29  *\n30  *\ntraceroute to esgf.nci.org.au (130.56.243.38), 30 hops max, 40 byte packets"
+      }
+    },
+    "noresg.nird.sigma2.no": {
+      "host": "noresg.nird.sigma2.no",
+      "resolved_ips": [
+        "158.36.102.245"
+      ],
+      "reverse_dns": null,
+      "dest_isp": null,
+      "dest_geo": {
+        "public_ip": "158.36.102.245",
+        "country": "Norway",
+        "country_code": "NO",
+        "region": "Oslo",
+        "city": "Oslo",
+        "latitude": 59.9127256,
+        "longitude": 10.7460948,
+        "isp": "Sikt - Kunnskapssektorens Tjenesteleverandor",
+        "org": "Sikt - Kunnskapssektorens Tjenesteleverandor",
+        "asn": "AS224",
+        "_provider": "ipwho.is"
+      },
+      "traceroute": {
+        "tool": "traceroute",
+        "hop_count": 30,
+        "status": "ok",
+        "raw": "1  10.2.0.1  4.468 ms\n 2  2.2.2.1  2.712 ms\n 3  123.254.123.17  3.870 ms\n 4  172.16.98.121  4.409 ms\n 5  172.28.1.49  4.850 ms\n 6  114.31.200.9  4.190 ms\n 7  114.31.192.42  99.412 ms\n 8  103.1.77.38  97.047 ms\n 9  103.1.76.145  97.615 ms\n10  103.1.77.121  96.686 ms\n11  114.31.206.51  96.369 ms\n12  80.81.65.217  96.749 ms\n13  62.216.137.165  257.473 ms\n14  85.95.25.121  295.613 ms\n15  85.95.25.14  259.703 ms\n16  195.66.225.24  281.995 ms\n17  109.105.97.124  285.934 ms\n18  109.105.101.22  292.774 ms\n19  *\n20  109.105.98.121  297.377 ms\n21  128.39.254.196  278.121 ms\n22  128.39.254.201  288.816 ms\n23  128.39.254.203  289.254 ms\n24  128.39.254.167  289.822 ms\n25  128.39.230.78  289.692 ms\n26  128.39.230.76  282.038 ms\n27  128.39.254.36  292.891 ms\n28  128.39.230.72  301.721 ms\n29  128.39.70.55  293.879 ms\n30  158.36.102.245  300.893 ms\ntraceroute to ingress.nird-lmd.sigma2.no (158.36.102.245), 30 hops max, 40 byte packets"
+      }
+    },
+    "esg-dn1.nsc.liu.se": {
+      "host": "esg-dn1.nsc.liu.se",
+      "resolved_ips": [
+        "130.236.100.123"
+      ],
+      "reverse_dns": "esg-dn1.nsc.liu.se",
+      "dest_isp": null,
+      "dest_geo": {
+        "public_ip": "130.236.100.123",
+        "country": "Sweden",
+        "country_code": "SE",
+        "region": "Ostergotland County",
+        "city": "Linkoping",
+        "latitude": 58.4108613,
+        "longitude": 15.6215709,
+        "isp": "Linkopings universitet",
+        "org": "Linkopings Universitet",
+        "asn": "AS2843",
+        "_provider": "ipwho.is"
+      },
+      "traceroute": {
+        "tool": "traceroute",
+        "hop_count": 25,
+        "status": "ok",
+        "raw": "1  10.2.0.1  4.011 ms\n 2  2.2.2.1  3.419 ms\n 3  123.254.123.17  4.214 ms\n 4  172.16.98.121  4.447 ms\n 5  172.28.1.49  5.467 ms\n 6  114.31.200.9  4.914 ms\n 7  114.31.192.42  98.600 ms\n 8  103.1.77.38  96.751 ms\n 9  103.1.76.145  97.877 ms\n10  103.1.77.121  96.775 ms\n11  114.31.206.51  96.421 ms\n12  80.81.65.217  97.085 ms\n13  62.216.137.165  256.338 ms\n14  85.95.26.26  279.716 ms\n15  85.95.25.14  259.186 ms\n16  195.66.225.24  262.510 ms\n17  109.105.97.124  266.843 ms\n18  109.105.101.22  272.698 ms\n19  109.105.98.136  292.247 ms\n20  86.104.202.54  283.078 ms\n21  86.104.202.57  294.743 ms\n22  86.104.202.95  313.965 ms\n23  130.242.64.87  300.114 ms\n24  130.236.228.23  319.018 ms\n25  130.236.100.123  302.397 ms\ntraceroute to esg-dn1.nsc.liu.se (130.236.100.123), 30 hops max, 40 byte packets"
+      }
+    },
+    "esgf-node.ornl.gov": {
+      "host": "esgf-node.ornl.gov",
+      "resolved_ips": [
+        "128.219.133.17"
+      ],
+      "reverse_dns": "onyx-external-vip.ccs.ornl.gov",
+      "dest_isp": null,
+      "dest_geo": {
+        "public_ip": "128.219.133.17",
+        "country": "United States",
+        "country_code": "US",
+        "region": "Tennessee",
+        "city": "Oak Ridge",
+        "latitude": 36.0103571,
+        "longitude": -84.2696421,
+        "isp": "Oak Ridge National Laboratory",
+        "org": "Oak Ridge National Laboratory",
+        "asn": "AS50",
+        "_provider": "ipwho.is"
+      },
+      "traceroute": {
+        "tool": "traceroute",
+        "hop_count": 20,
+        "status": "ok",
+        "raw": "1  10.2.0.1  4.409 ms\n 2  2.2.2.1  4.392 ms\n 3  123.254.123.17  3.792 ms\n 4  172.16.98.121  4.627 ms\n 5  172.28.1.49  5.316 ms\n 6  103.26.68.236  7.800 ms\n 7  184.104.194.233  155.513 ms\n 8  72.52.92.134  151.020 ms\n 9  66.220.4.197  147.804 ms\n10  134.55.56.20  205.945 ms\n11  134.55.56.93  206.390 ms\n12  134.55.57.196  204.253 ms\n13  134.55.56.173  208.953 ms\n14  134.55.57.230  207.490 ms\n15  134.55.57.2  207.202 ms\n16  198.124.192.117  206.800 ms\n17  198.124.192.118  206.094 ms\n18  128.219.138.101  204.633 ms\n19  128.219.138.73  207.176 ms\n20  128.219.140.108  208.019 ms !X\ntraceroute to onyx-external-vip.ccs.ornl.gov (128.219.133.17), 30 hops max, 40 byte packets"
+      }
+    },
+    "g-52ba3.fd635.8443.data.globus.org": {
+      "host": "g-52ba3.fd635.8443.data.globus.org",
+      "resolved_ips": [
+        "140.221.68.105",
+        "140.221.68.106",
+        "140.221.68.107",
+        "140.221.68.108",
+        "140.221.68.109"
+      ],
+      "reverse_dns": "dtn-05.pub.alcf.anl.gov",
+      "dest_isp": null,
+      "dest_geo": {
+        "public_ip": "140.221.68.105",
+        "country": "United States",
+        "country_code": "US",
+        "region": "District of Columbia",
+        "city": "Washington",
+        "latitude": 38.8951121,
+        "longitude": -77.0363706,
+        "isp": "Argonne National Laboratory",
+        "org": "Argonne National Laboratory",
+        "asn": "AS683",
+        "_provider": "ipwho.is"
+      },
+      "traceroute": {
+        "tool": "traceroute",
+        "hop_count": 21,
+        "status": "ok",
+        "raw": "1  10.2.0.1  5.016 ms\n 2  2.2.2.1  2.387 ms\n 3  123.254.123.17  3.802 ms\n 4  172.16.98.121  4.252 ms\n 5  172.28.1.49  5.654 ms\n 6  103.26.68.236  7.222 ms\n 7  184.104.194.233  149.503 ms\n 8  72.52.92.134  153.035 ms\n 9  66.220.4.197  147.453 ms\n10  134.55.57.179  202.719 ms\n11  134.55.57.216  199.373 ms\n12  134.55.57.201  201.951 ms\n13  134.55.56.106  198.383 ms\n14  134.55.56.245  199.618 ms\n15  134.55.57.184  201.103 ms\n16  134.55.57.167  200.235 ms\n17  198.124.218.101  199.215 ms\n18  198.124.218.102  200.405 ms\n19  130.202.222.106  199.977 ms\n20  140.221.47.250  199.259 ms\n21  140.221.68.108  201.848 ms !X\ntraceroute: Warning: g-52ba3.fd635.8443.data.globus.org has multiple addresses; using 140.221.68.108\ntraceroute to g-52ba3.fd635.8443.data.globus.org (140.221.68.108), 30 hops max, 40 byte packets"
+      }
+    },
+    "g-eba899.6b7bd8.0ec8.data.globus.org": {
+      "host": "g-eba899.6b7bd8.0ec8.data.globus.org",
+      "resolved_ips": [
+        "128.55.200.27"
+      ],
+      "reverse_dns": "dtn-ro-new.nersc.gov",
+      "dest_isp": null,
+      "dest_geo": {
+        "public_ip": "128.55.200.27",
+        "country": "United States",
+        "country_code": "US",
+        "region": "California",
+        "city": "San Francisco",
+        "latitude": 37.7749262,
+        "longitude": -122.419422,
+        "isp": "National Energy Research Scientific Computing Center",
+        "org": "ESnet",
+        "asn": "AS2936",
+        "_provider": "ipwho.is"
+      },
+      "traceroute": {
+        "tool": "traceroute",
+        "hop_count": 17,
+        "status": "ok",
+        "raw": "1  10.2.0.1  4.013 ms\n 2  2.2.2.1  3.529 ms\n 3  123.254.123.17  3.361 ms\n 4  172.16.98.121  4.246 ms\n 5  172.28.1.49  5.345 ms\n 6  103.26.68.236  8.683 ms\n 7  184.104.194.233  150.045 ms\n 8  72.52.92.134  150.682 ms\n 9  66.220.4.197  148.176 ms\n10  134.55.57.145  153.015 ms\n11  134.55.56.38  152.205 ms\n12  134.55.58.141  149.798 ms\n13  198.129.78.113  151.796 ms\n14  198.129.78.114  153.477 ms\n15  128.55.192.61  151.800 ms\n16  128.55.226.101  153.692 ms\n17  128.55.200.27  151.464 ms\ntraceroute to g-eba899.6b7bd8.0ec8.data.globus.org (128.55.200.27), 30 hops max, 40 byte packets"
+      }
+    }
+  },
+  "results": [
+    {
+      "label": "BSC_1GB",
+      "url": "https://esgf.bsc.es/thredds/fileServer/esg_dataroot/a1u8-CMIP-r20/CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r20i1p1f1/day/hur/gr/v20210303/hur_day_EC-Earth3_historical_r20i1p1f1_gr_18500101-18501231.nc",
+      "started": "2026-12-03T19:43:22.730652+00:00",
+      "status": "verified",
+      "expected_sha256": "616e02c9704f9b39f6585d3e1c1241abf18c21b94d7f8262ba2c37662cf8100d",
+      "computed_sha256": "616e02c9704f9b39f6585d3e1c1241abf18c21b94d7f8262ba2c37662cf8100d",
+      "sha256_match": true,
+      "total_bytes": 1341138713,
+      "downloaded_bytes": 1341138713,
+      "completion_evidence": "size",
+      "network_offline": false,
+      "accept_ranges": true,
+      "resumes": 0,
+      "attempts": 1,
+      "wall_time_s": 176.21,
+      "active_transfer_s": 174.88440849998733,
+      "avg_rate_MBps": 7.313,
+      "first_connect_timings": {
+        "dns_s": 0.0031,
+        "tcp_connect_s": 0.0004,
+        "tls_handshake_s": 0.7998,
+        "tls_version": "TLSv1.2",
+        "peer_ip": "84.88.53.197",
+        "ttfb_s": 0.4995
+      },
+      "throughput_samples": [
+        [
+          6.38,
+          0.336
+        ],
+        [
+          11.38,
+          1.799
+        ],
+        [
+          16.39,
+          3.716
+        ],
+        [
+          21.39,
+          6.878
+        ],
+        [
+          26.4,
+          9.004
+        ],
+        [
+          31.4,
+          9.014
+        ],
+        [
+          36.4,
+          10.229
+        ],
+        [
+          41.4,
+          10.316
+        ],
+        [
+          46.4,
+          8.765
+        ],
+        [
+          51.4,
+          8.396
+        ],
+        [
+          56.4,
+          8.869
+        ],
+        [
+          61.4,
+          9.5
+        ],
+        [
+          66.4,
+          10.135
+        ],
+        [
+          71.4,
+          9.759
+        ],
+        [
+          76.42,
+          9.937
+        ],
+        [
+          81.42,
+          9.966
+        ],
+        [
+          86.46,
+          10.137
+        ],
+        [
+          91.55,
+          7.016
+        ],
+        [
+          96.56,
+          6.238
+        ],
+        [
+          101.56,
+          6.508
+        ],
+        [
+          106.66,
+          6.179
+        ],
+        [
+          111.66,
+          5.877
+        ],
+        [
+          116.66,
+          5.521
+        ],
+        [
+          121.66,
+          5.694
+        ],
+        [
+          126.67,
+          6.178
+        ],
+        [
+          131.67,
+          7.101
+        ],
+        [
+          136.68,
+          7.685
+        ],
+        [
+          141.69,
+          6.964
+        ],
+        [
+          146.69,
+          7.39
+        ],
+        [
+          151.69,
+          6.642
+        ],
+        [
+          156.69,
+          6.664
+        ],
+        [
+          161.69,
+          7.365
+        ],
+        [
+          166.8,
+          7.102
+        ],
+        [
+          171.8,
+          6.19
+        ]
+      ],
+      "stalls": 0,
+      "errors": [],
+      "redirect_chain": [],
+      "finished": "2026-12-03T19:46:18.970766+00:00",
+      "host": "esgf.bsc.es"
+    },
+    {
+      "label": "CEDA_1GB",
+      "url": "https://esgf.ceda.ac.uk/thredds/fileServer/esg_cmip6/CMIP6/CMIP/CCCma/CanESM5/historical/r1i1p2f1/Omon/thetao/gn/v20190429/thetao_Omon_CanESM5_historical_r1i1p2f1_gn_185001-186012.nc",
+      "started": "2026-12-03T19:46:27.344983+00:00",
+      "status": "verified",
+      "expected_sha256": "fa7c3a0a6cbe4aec8805fda48948972a0bc42aec4fdd065ff3c5b61763522ea6",
+      "computed_sha256": "fa7c3a0a6cbe4aec8805fda48948972a0bc42aec4fdd065ff3c5b61763522ea6",
+      "sha256_match": true,
+      "total_bytes": 1110603079,
+      "downloaded_bytes": 1110603079,
+      "completion_evidence": "size",
+      "network_offline": false,
+      "accept_ranges": true,
+      "resumes": 0,
+      "attempts": 1,
+      "wall_time_s": 208.75,
+      "active_transfer_s": 207.45613858300203,
+      "avg_rate_MBps": 5.105,
+      "first_connect_timings": {
+        "dns_s": 0.0026,
+        "tcp_connect_s": 0.0004,
+        "tls_handshake_s": 0.5797,
+        "tls_version": "TLSv1.3",
+        "peer_ip": "130.246.1.20",
+        "ttfb_s": 0.6833
+      },
+      "throughput_samples": [
+        [
+          6.31,
+          2.962
+        ],
+        [
+          11.44,
+          4.404
+        ],
+        [
+          16.49,
+          3.424
+        ],
+        [
+          21.5,
+          4.848
+        ],
+        [
+          26.51,
+          4.572
+        ],
+        [
+          31.52,
+          5.991
+        ],
+        [
+          36.55,
+          8.275
+        ],
+        [
+          41.56,
+          6.361
+        ],
+        [
+          46.59,
+          4.911
+        ],
+        [
+          51.6,
+          4.611
+        ],
+        [
+          56.61,
+          4.723
+        ],
+        [
+          61.64,
+          5.572
+        ],
+        [
+          66.64,
+          5.312
+        ],
+        [
+          71.64,
+          4.842
+        ],
+        [
+          76.64,
+          4.884
+        ],
+        [
+          81.64,
+          5.671
+        ],
+        [
+          87.11,
+          6.672
+        ],
+        [
+          92.12,
+          4.685
+        ],
+        [
+          97.12,
+          4.633
+        ],
+        [
+          102.12,
+          4.127
+        ],
+        [
+          107.13,
+          3.682
+        ],
+        [
+          112.13,
+          3.99
+        ],
+        [
+          117.14,
+          4.205
+        ],
+        [
+          122.4,
+          5.547
+        ],
+        [
+          127.4,
+          5.387
+        ],
+        [
+          132.41,
+          4.667
+        ],
+        [
+          137.41,
+          5.219
+        ],
+        [
+          142.42,
+          6.175
+        ],
+        [
+          147.48,
+          5.492
+        ],
+        [
+          152.48,
+          5.41
+        ],
+        [
+          157.48,
+          5.599
+        ],
+        [
+          162.58,
+          5.697
+        ],
+        [
+          167.58,
+          6.343
+        ],
+        [
+          172.58,
+          6.859
+        ],
+        [
+          177.66,
+          6.149
+        ],
+        [
+          182.67,
+          4.748
+        ],
+        [
+          187.67,
+          4.22
+        ],
+        [
+          192.68,
+          3.025
+        ],
+        [
+          197.69,
+          4.519
+        ],
+        [
+          202.69,
+          5.042
+        ],
+        [
+          207.69,
+          5.584
+        ]
+      ],
+      "stalls": 0,
+      "errors": [],
+      "redirect_chain": [],
+      "finished": "2026-12-03T19:49:56.144806+00:00",
+      "host": "esgf.ceda.ac.uk"
+    },
+    {
+      "label": "DKRZ_1GB",
+      "url": "https://esgf3.dkrz.de/thredds/fileServer/cmip6/CMIP/CCCma/CanESM5/historical/r1i1p2f1/Omon/thetao/gn/v20190429/thetao_Omon_CanESM5_historical_r1i1p2f1_gn_185001-186012.nc",
+      "started": "2026-12-03T19:50:29.223494+00:00",
+      "status": "verified",
+      "expected_sha256": "fa7c3a0a6cbe4aec8805fda48948972a0bc42aec4fdd065ff3c5b61763522ea6",
+      "computed_sha256": "fa7c3a0a6cbe4aec8805fda48948972a0bc42aec4fdd065ff3c5b61763522ea6",
+      "sha256_match": true,
+      "total_bytes": 1110603079,
+      "downloaded_bytes": 1110603079,
+      "completion_evidence": "size",
+      "network_offline": false,
+      "accept_ranges": true,
+      "resumes": 0,
+      "attempts": 1,
+      "wall_time_s": 199.23,
+      "active_transfer_s": 197.54165775,
+      "avg_rate_MBps": 5.362,
+      "first_connect_timings": {
+        "dns_s": 0.006,
+        "tcp_connect_s": 0.0004,
+        "tls_handshake_s": 0.62,
+        "tls_version": "TLSv1.3",
+        "peer_ip": "136.172.32.139",
+        "ttfb_s": 1.0231
+      },
+      "throughput_samples": [
+        [
+          7.01,
+          3.804
+        ],
+        [
+          12.03,
+          5.654
+        ],
+        [
+          17.03,
+          5.171
+        ],
+        [
+          22.03,
+          5.233
+        ],
+        [
+          27.04,
+          5.77
+        ],
+        [
+          32.04,
+          7.384
+        ],
+        [
+          37.04,
+          6.109
+        ],
+        [
+          42.04,
+          7.117
+        ],
+        [
+          47.05,
+          7.316
+        ],
+        [
+          52.05,
+          7.713
+        ],
+        [
+          57.06,
+          7.649
+        ],
+        [
+          62.06,
+          5.551
+        ],
+        [
+          67.07,
+          4.284
+        ],
+        [
+          72.08,
+          4.028
+        ],
+        [
+          77.09,
+          4.154
+        ],
+        [
+          82.1,
+          4.948
+        ],
+        [
+          87.1,
+          5.37
+        ],
+        [
+          92.15,
+          6.546
+        ],
+        [
+          97.49,
+          6.326
+        ],
+        [
+          102.51,
+          4.224
+        ],
+        [
+          107.51,
+          2.489
+        ],
+        [
+          112.56,
+          2.827
+        ],
+        [
+          117.58,
+          3.312
+        ],
+        [
+          122.58,
+          4.611
+        ],
+        [
+          127.68,
+          4.35
+        ],
+        [
+          132.69,
+          3.604
+        ],
+        [
+          137.7,
+          3.71
+        ],
+        [
+          142.7,
+          3.916
+        ],
+        [
+          147.7,
+          4.805
+        ],
+        [
+          152.7,
+          5.59
+        ],
+        [
+          157.86,
+          5.814
+        ],
+        [
+          162.86,
+          5.718
+        ],
+        [
+          167.87,
+          4.863
+        ],
+        [
+          172.87,
+          5.359
+        ],
+        [
+          177.87,
+          5.393
+        ],
+        [
+          182.89,
+          6.136
+        ],
+        [
+          187.89,
+          8.005
+        ],
+        [
+          192.94,
+          6.303
+        ],
+        [
+          197.94,
+          7.459
+        ]
+      ],
+      "stalls": 0,
+      "errors": [],
+      "redirect_chain": [],
+      "finished": "2026-12-03T19:53:48.465718+00:00",
+      "host": "esgf3.dkrz.de"
+    },
+    {
+      "label": "IPSL_1GB",
+      "url": "https://vesg.ipsl.upmc.fr/thredds/fileServer/cmip6/CMIP/IPSL/IPSL-CM5A2-INCA/historical/r1i1p1f1/E3hrPt/o3/gr/v20240619/o3_E3hrPt_IPSL-CM5A2-INCA_historical_r1i1p1f1_gr_185001010300-185101010000.nc",
+      "started": "2026-12-03T19:54:18.028832+00:00",
+      "status": "failed",
+      "expected_sha256": "74b74462397db381104f051b3ffd9f9d9af86c54d0f28e2152b1e8dd73c25ce1",
+      "computed_sha256": null,
+      "sha256_match": null,
+      "total_bytes": null,
+      "downloaded_bytes": 0,
+      "completion_evidence": null,
+      "network_offline": false,
+      "accept_ranges": null,
+      "resumes": 0,
+      "attempts": 1,
+      "wall_time_s": 2.02,
+      "active_transfer_s": 0.0,
+      "avg_rate_MBps": null,
+      "first_connect_timings": null,
+      "throughput_samples": [],
+      "stalls": 0,
+      "errors": [
+        "attempt 1: unsupported redirect: HTTP 301 from vesg.ipsl.upmc.fr redirects to a non-https location: 'http://esgf.ipsl.fr/fileServer/esg_ipsl/CMIP6/CMIP/IPSL/IPSL-CM5A2-INCA/historical/r1i1p1f1/E3hrPt/o3/gr/v20240619/o3_E3hrPt_IPSL-CM5A2-INCA_historical_r1i1p1f1_gr_185001010300-185101010000.nc'"
+      ],
+      "redirect_chain": [
+        {
+          "from": "https://vesg.ipsl.upmc.fr/thredds/fileServer/cmip6/CMIP/IPSL/IPSL-CM5A2-INCA/historical/r1i1p1f1/E3hrPt/o3/gr/v20240619/o3_E3hrPt_IPSL-CM5A2-INCA_historical_r1i1p1f1_gr_185001010300-185101010000.nc",
+          "status": 301,
+          "location": "http://esgf.ipsl.fr/fileServer/esg_ipsl/CMIP6/CMIP/IPSL/IPSL-CM5A2-INCA/historical/r1i1p1f1/E3hrPt/o3/gr/v20240619/o3_E3hrPt_IPSL-CM5A2-INCA_historical_r1i1p1f1_gr_185001010300-185101010000.nc"
+        }
+      ],
+      "finished": "2026-12-03T19:54:20.052459+00:00",
+      "host": "vesg.ipsl.upmc.fr"
+    },
+    {
+      "label": "NCI_1GB",
+      "url": "https://esgf.nci.org.au/thredds/fileServer/esgcet/replica/CMIP6/CMIP/CCCma/CanESM5/historical/r1i1p2f1/Omon/thetao/gn/v20190429/thetao_Omon_CanESM5_historical_r1i1p2f1_gn_185001-186012.nc",
+      "started": "2026-12-03T19:55:02.538855+00:00",
+      "status": "verified",
+      "expected_sha256": "fa7c3a0a6cbe4aec8805fda48948972a0bc42aec4fdd065ff3c5b61763522ea6",
+      "computed_sha256": "fa7c3a0a6cbe4aec8805fda48948972a0bc42aec4fdd065ff3c5b61763522ea6",
+      "sha256_match": true,
+      "total_bytes": 1110603079,
+      "downloaded_bytes": 1110603079,
+      "completion_evidence": "size",
+      "network_offline": false,
+      "accept_ranges": true,
+      "resumes": 4,
+      "attempts": 5,
+      "wall_time_s": 277.79,
+      "active_transfer_s": 261.05017183300515,
+      "avg_rate_MBps": 4.057,
+      "first_connect_timings": {
+        "dns_s": 0.0036,
+        "tcp_connect_s": 0.0006,
+        "tls_handshake_s": 0.0329,
+        "tls_version": "TLSv1.3",
+        "peer_ip": "130.56.243.38",
+        "ttfb_s": 0.1038
+      },
+      "throughput_samples": [
+        [
+          5.45,
+          3.243
+        ],
+        [
+          10.52,
+          2.365
+        ],
+        [
+          15.57,
+          2.142
+        ],
+        [
+          20.61,
+          2.401
+        ],
+        [
+          25.61,
+          2.801
+        ],
+        [
+          30.78,
+          5.217
+        ],
+        [
+          35.79,
+          8.352
+        ],
+        [
+          40.79,
+          8.675
+        ],
+        [
+          45.79,
+          5.325
+        ],
+        [
+          55.52,
+          5.589
+        ],
+        [
+          60.52,
+          6.947
+        ],
+        [
+          65.53,
+          3.617
+        ],
+        [
+          70.55,
+          7.234
+        ],
+        [
+          75.7,
+          3.985
+        ],
+        [
+          80.82,
+          3.773
+        ],
+        [
+          85.86,
+          4.142
+        ],
+        [
+          90.95,
+          5.262
+        ],
+        [
+          95.96,
+          3.835
+        ],
+        [
+          105.52,
+          7.916
+        ],
+        [
+          110.52,
+          7.801
+        ],
+        [
+          115.52,
+          7.998
+        ],
+        [
+          123.47,
+          10.063
+        ],
+        [
+          128.65,
+          12.734
+        ],
+        [
+          213.11,
+          5.314
+        ],
+        [
+          218.12,
+          3.223
+        ],
+        [
+          223.24,
+          4.237
+        ],
+        [
+          228.51,
+          5.363
+        ],
+        [
+          233.54,
+          4.867
+        ],
+        [
+          238.54,
+          5.629
+        ],
+        [
+          243.54,
+          3.563
+        ],
+        [
+          248.55,
+          3.136
+        ],
+        [
+          253.67,
+          4.98
+        ],
+        [
+          258.71,
+          2.809
+        ],
+        [
+          263.71,
+          3.707
+        ],
+        [
+          268.73,
+          2.982
+        ],
+        [
+          273.74,
+          2.423
+        ]
+      ],
+      "stalls": 1,
+      "errors": [
+        "attempt 4: TimeoutError: The read operation timed out"
+      ],
+      "redirect_chain": [],
+      "finished": "2026-12-03T19:59:40.349739+00:00",
+      "host": "esgf.nci.org.au"
+    },
+    {
+      "label": "NORESG_1GB",
+      "url": "https://noresg.nird.sigma2.no/thredds/fileServer/esg_dataroot/cmor/CMIP6/CMIP/NCC/NorCPM1/historical/r4i1p1f1/Amon/hus/gn/v20200724/hus_Amon_NorCPM1_historical_r4i1p1f1_gn_185001-201412.nc",
+      "started": "2026-12-03T19:59:50.149224+00:00",
+      "status": "verified",
+      "expected_sha256": "ce22a4694c5cd6901b6090fdcdf6bf3f946e9c2c6cd26b1b49cf347476274093",
+      "computed_sha256": "ce22a4694c5cd6901b6090fdcdf6bf3f946e9c2c6cd26b1b49cf347476274093",
+      "sha256_match": true,
+      "total_bytes": 1249487683,
+      "downloaded_bytes": 1249487683,
+      "completion_evidence": "size",
+      "network_offline": false,
+      "accept_ranges": true,
+      "resumes": 0,
+      "attempts": 1,
+      "wall_time_s": 154.36,
+      "active_transfer_s": 153.15103670799,
+      "avg_rate_MBps": 7.781,
+      "first_connect_timings": {
+        "dns_s": 0.0022,
+        "tcp_connect_s": 0.0004,
+        "tls_handshake_s": 0.601,
+        "tls_version": "TLSv1.3",
+        "peer_ip": "158.36.102.245",
+        "ttfb_s": 0.5777
+      },
+      "throughput_samples": [
+        [
+          6.44,
+          2.967
+        ],
+        [
+          11.45,
+          8.054
+        ],
+        [
+          16.45,
+          8.53
+        ],
+        [
+          21.45,
+          8.666
+        ],
+        [
+          26.45,
+          9.199
+        ],
+        [
+          31.45,
+          11.742
+        ],
+        [
+          36.48,
+          12.716
+        ],
+        [
+          41.48,
+          12.762
+        ],
+        [
+          46.48,
+          8.004
+        ],
+        [
+          51.5,
+          5.983
+        ],
+        [
+          56.5,
+          6.346
+        ],
+        [
+          61.51,
+          6.568
+        ],
+        [
+          66.57,
+          7.678
+        ],
+        [
+          71.57,
+          8.306
+        ],
+        [
+          76.57,
+          9.37
+        ],
+        [
+          81.57,
+          9.459
+        ],
+        [
+          86.57,
+          6.724
+        ],
+        [
+          91.58,
+          5.896
+        ],
+        [
+          96.58,
+          6.218
+        ],
+        [
+          101.58,
+          6.428
+        ],
+        [
+          106.58,
+          8.186
+        ],
+        [
+          111.59,
+          12.118
+        ],
+        [
+          116.66,
+          9.91
+        ],
+        [
+          121.66,
+          7.968
+        ],
+        [
+          126.7,
+          6.481
+        ],
+        [
+          131.74,
+          5.762
+        ],
+        [
+          136.74,
+          5.53
+        ],
+        [
+          141.74,
+          5.251
+        ],
+        [
+          146.77,
+          5.737
+        ],
+        [
+          151.77,
+          6.034
+        ]
+      ],
+      "stalls": 0,
+      "errors": [],
+      "redirect_chain": [],
+      "finished": "2026-12-03T20:02:24.536367+00:00",
+      "host": "noresg.nird.sigma2.no"
+    },
+    {
+      "label": "LIU_1GB",
+      "url": "https://esg-dn1.nsc.liu.se/thredds/fileServer/esg_dataroot10/cmip6data/20250305_smhi_req00232/CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3-HR/historical/r1i1p1f1/Omon/so/gn/v20250225/so_Omon_EC-Earth3-HR_historical_r1i1p1f1_gn_185101-185112.nc",
+      "started": "2026-12-03T20:02:29.643784+00:00",
+      "status": "verified",
+      "expected_sha256": "8b0ca29dc71af8ccf11bf7c9670acbf8dae33f1239263a98419b5385350bddc8",
+      "computed_sha256": "8b0ca29dc71af8ccf11bf7c9670acbf8dae33f1239263a98419b5385350bddc8",
+      "sha256_match": true,
+      "total_bytes": 1692839176,
+      "downloaded_bytes": 1692839176,
+      "completion_evidence": "size",
+      "network_offline": false,
+      "accept_ranges": true,
+      "resumes": 0,
+      "attempts": 1,
+      "wall_time_s": 375.73,
+      "active_transfer_s": 374.40139612500207,
+      "avg_rate_MBps": 4.312,
+      "first_connect_timings": {
+        "dns_s": 0.0033,
+        "tcp_connect_s": 0.0005,
+        "tls_handshake_s": 0.962,
+        "tls_version": "TLSv1.2",
+        "peer_ip": "130.236.100.123",
+        "ttfb_s": 0.3421
+      },
+      "throughput_samples": [
+        [
+          6.39,
+          3.629
+        ],
+        [
+          11.39,
+          4.974
+        ],
+        [
+          16.39,
+          4.838
+        ],
+        [
+          21.39,
+          5.105
+        ],
+        [
+          26.45,
+          4.609
+        ],
+        [
+          31.48,
+          3.796
+        ],
+        [
+          36.52,
+          3.111
+        ],
+        [
+          41.53,
+          3.318
+        ],
+        [
+          46.58,
+          2.871
+        ],
+        [
+          51.59,
+          3.391
+        ],
+        [
+          56.64,
+          3.474
+        ],
+        [
+          61.67,
+          4.254
+        ],
+        [
+          66.78,
+          4.648
+        ],
+        [
+          72.19,
+          2.79
+        ],
+        [
+          77.3,
+          4.346
+        ],
+        [
+          82.54,
+          5.319
+        ],
+        [
+          87.6,
+          3.492
+        ],
+        [
+          92.62,
+          3.344
+        ],
+        [
+          97.65,
+          3.399
+        ],
+        [
+          102.65,
+          2.818
+        ],
+        [
+          107.68,
+          2.882
+        ],
+        [
+          112.72,
+          2.046
+        ],
+        [
+          117.77,
+          2.18
+        ],
+        [
+          122.8,
+          2.086
+        ],
+        [
+          127.88,
+          1.895
+        ],
+        [
+          132.92,
+          2.012
+        ],
+        [
+          137.96,
+          2.305
+        ],
+        [
+          143.0,
+          2.453
+        ],
+        [
+          148.05,
+          2.848
+        ],
+        [
+          153.05,
+          3.009
+        ],
+        [
+          158.06,
+          3.95
+        ],
+        [
+          163.07,
+          6.248
+        ],
+        [
+          168.07,
+          7.68
+        ],
+        [
+          173.1,
+          7.899
+        ],
+        [
+          178.1,
+          7.803
+        ],
+        [
+          183.12,
+          5.819
+        ],
+        [
+          188.15,
+          3.772
+        ],
+        [
+          193.15,
+          4.44
+        ],
+        [
+          198.16,
+          4.438
+        ],
+        [
+          203.16,
+          5.274
+        ],
+        [
+          208.16,
+          4.882
+        ],
+        [
+          213.16,
+          6.341
+        ],
+        [
+          218.17,
+          6.388
+        ],
+        [
+          223.42,
+          5.628
+        ],
+        [
+          228.42,
+          3.227
+        ],
+        [
+          233.44,
+          3.308
+        ],
+        [
+          238.45,
+          3.447
+        ],
+        [
+          243.47,
+          4.421
+        ],
+        [
+          248.47,
+          6.368
+        ],
+        [
+          253.58,
+          5.465
+        ],
+        [
+          258.66,
+          4.628
+        ],
+        [
+          263.67,
+          4.779
+        ],
+        [
+          268.8,
+          3.75
+        ],
+        [
+          273.84,
+          3.379
+        ],
+        [
+          278.85,
+          3.018
+        ],
+        [
+          283.88,
+          3.085
+        ],
+        [
+          288.88,
+          3.843
+        ],
+        [
+          293.9,
+          5.507
+        ],
+        [
+          298.9,
+          7.558
+        ],
+        [
+          304.03,
+          7.65
+        ],
+        [
+          309.04,
+          4.692
+        ],
+        [
+          314.05,
+          4.935
+        ],
+        [
+          319.05,
+          5.082
+        ],
+        [
+          324.22,
+          3.983
+        ],
+        [
+          329.29,
+          3.827
+        ],
+        [
+          334.29,
+          4.312
+        ],
+        [
+          339.29,
+          4.39
+        ],
+        [
+          344.31,
+          4.606
+        ],
+        [
+          349.31,
+          3.869
+        ],
+        [
+          354.31,
+          4.004
+        ],
+        [
+          359.34,
+          4.212
+        ],
+        [
+          364.46,
+          4.641
+        ],
+        [
+          369.49,
+          5.049
+        ],
+        [
+          374.5,
+          5.932
+        ]
+      ],
+      "stalls": 0,
+      "errors": [],
+      "redirect_chain": [],
+      "finished": "2026-12-03T20:08:45.427103+00:00",
+      "host": "esg-dn1.nsc.liu.se"
+    },
+    {
+      "label": "ORNL_1GB",
+      "url": "https://esgf-node.ornl.gov/thredds/fileServer/css03_data/CMIP6/CMIP/CCCma/CanESM5/historical/r1i1p2f1/Omon/thetao/gn/v20190429/thetao_Omon_CanESM5_historical_r1i1p2f1_gn_185001-186012.nc",
+      "started": "2026-12-03T20:08:48.943128+00:00",
+      "status": "verified",
+      "expected_sha256": "fa7c3a0a6cbe4aec8805fda48948972a0bc42aec4fdd065ff3c5b61763522ea6",
+      "computed_sha256": "fa7c3a0a6cbe4aec8805fda48948972a0bc42aec4fdd065ff3c5b61763522ea6",
+      "sha256_match": true,
+      "total_bytes": 1110603079,
+      "downloaded_bytes": 1110603079,
+      "completion_evidence": "size",
+      "network_offline": false,
+      "accept_ranges": true,
+      "resumes": 0,
+      "attempts": 1,
+      "wall_time_s": 1336.0,
+      "active_transfer_s": 1335.1123209590005,
+      "avg_rate_MBps": 0.793,
+      "first_connect_timings": {
+        "dns_s": 0.0032,
+        "tcp_connect_s": 0.0004,
+        "tls_handshake_s": 0.4199,
+        "tls_version": "TLSv1.3",
+        "peer_ip": "128.219.133.17",
+        "ttfb_s": 0.4272
+      },
+      "throughput_samples": [
+        [
+          6.05,
+          0.284
+        ],
+        [
+          11.21,
+          0.305
+        ],
+        [
+          16.37,
+          0.302
+        ],
+        [
+          21.52,
+          0.303
+        ],
+        [
+          26.7,
+          0.301
+        ],
+        [
+          31.86,
+          0.302
+        ],
+        [
+          37.03,
+          0.302
+        ],
+        [
+          42.19,
+          0.302
+        ],
+        [
+          47.21,
+          0.298
+        ],
+        [
+          52.36,
+          0.303
+        ],
+        [
+          57.53,
+          0.302
+        ],
+        [
+          62.68,
+          0.303
+        ],
+        [
+          67.86,
+          0.302
+        ],
+        [
+          73.01,
+          0.303
+        ],
+        [
+          78.17,
+          0.302
+        ],
+        [
+          83.32,
+          0.302
+        ],
+        [
+          88.49,
+          0.302
+        ],
+        [
+          93.65,
+          0.302
+        ],
+        [
+          98.81,
+          0.302
+        ],
+        [
+          103.98,
+          0.302
+        ],
+        [
+          109.12,
+          0.303
+        ],
+        [
+          114.28,
+          0.302
+        ],
+        [
+          119.44,
+          0.303
+        ],
+        [
+          124.59,
+          0.303
+        ],
+        [
+          129.73,
+          0.303
+        ],
+        [
+          134.88,
+          0.303
+        ],
+        [
+          140.03,
+          0.302
+        ],
+        [
+          145.21,
+          0.302
+        ],
+        [
+          150.36,
+          0.302
+        ],
+        [
+          155.5,
+          0.303
+        ],
+        [
+          160.66,
+          0.302
+        ],
+        [
+          165.84,
+          0.301
+        ],
+        [
+          170.99,
+          0.303
+        ],
+        [
+          176.15,
+          0.305
+        ],
+        [
+          181.3,
+          0.303
+        ],
+        [
+          186.47,
+          0.301
+        ],
+        [
+          191.62,
+          0.303
+        ],
+        [
+          196.79,
+          0.302
+        ],
+        [
+          201.94,
+          0.302
+        ],
+        [
+          207.09,
+          0.303
+        ],
+        [
+          212.24,
+          0.303
+        ],
+        [
+          217.4,
+          0.302
+        ],
+        [
+          222.55,
+          0.291
+        ],
+        [
+          227.72,
+          0.302
+        ],
+        [
+          232.87,
+          0.302
+        ],
+        [
+          238.04,
+          0.302
+        ],
+        [
+          243.19,
+          0.303
+        ],
+        [
+          248.35,
+          0.302
+        ],
+        [
+          253.51,
+          0.303
+        ],
+        [
+          258.69,
+          0.304
+        ],
+        [
+          263.84,
+          0.303
+        ],
+        [
+          269.01,
+          0.302
+        ],
+        [
+          274.15,
+          0.303
+        ],
+        [
+          279.3,
+          0.303
+        ],
+        [
+          284.48,
+          0.301
+        ],
+        [
+          289.63,
+          0.303
+        ],
+        [
+          294.8,
+          0.302
+        ],
+        [
+          299.95,
+          0.303
+        ],
+        [
+          305.05,
+          0.281
+        ],
+        [
+          310.2,
+          0.303
+        ],
+        [
+          315.36,
+          0.302
+        ],
+        [
+          320.56,
+          0.3
+        ],
+        [
+          325.75,
+          0.3
+        ],
+        [
+          330.9,
+          0.303
+        ],
+        [
+          336.07,
+          0.302
+        ],
+        [
+          341.22,
+          0.303
+        ],
+        [
+          346.37,
+          0.303
+        ],
+        [
+          351.55,
+          0.301
+        ],
+        [
+          356.71,
+          0.302
+        ],
+        [
+          361.86,
+          0.303
+        ],
+        [
+          367.02,
+          0.302
+        ],
+        [
+          372.19,
+          0.302
+        ],
+        [
+          377.35,
+          0.302
+        ],
+        [
+          382.5,
+          0.303
+        ],
+        [
+          387.64,
+          0.303
+        ],
+        [
+          392.8,
+          0.302
+        ],
+        [
+          397.96,
+          0.302
+        ],
+        [
+          403.13,
+          0.301
+        ],
+        [
+          408.31,
+          0.301
+        ],
+        [
+          413.47,
+          0.302
+        ],
+        [
+          418.64,
+          0.301
+        ],
+        [
+          423.8,
+          0.306
+        ],
+        [
+          428.96,
+          0.302
+        ],
+        [
+          434.11,
+          0.303
+        ],
+        [
+          439.27,
+          0.302
+        ],
+        [
+          444.44,
+          0.302
+        ],
+        [
+          449.6,
+          0.302
+        ],
+        [
+          454.78,
+          0.301
+        ],
+        [
+          459.95,
+          0.302
+        ],
+        [
+          465.1,
+          0.302
+        ],
+        [
+          470.29,
+          0.301
+        ],
+        [
+          475.47,
+          0.301
+        ],
+        [
+          480.63,
+          0.302
+        ],
+        [
+          485.81,
+          0.301
+        ],
+        [
+          490.96,
+          0.303
+        ],
+        [
+          496.13,
+          0.301
+        ],
+        [
+          501.28,
+          0.303
+        ],
+        [
+          506.45,
+          0.305
+        ],
+        [
+          511.6,
+          0.303
+        ],
+        [
+          516.79,
+          0.301
+        ],
+        [
+          521.95,
+          0.302
+        ],
+        [
+          527.0,
+          0.296
+        ],
+        [
+          532.16,
+          0.302
+        ],
+        [
+          537.32,
+          0.302
+        ],
+        [
+          542.48,
+          0.302
+        ],
+        [
+          547.54,
+          0.296
+        ],
+        [
+          552.68,
+          0.303
+        ],
+        [
+          557.83,
+          0.303
+        ],
+        [
+          563.0,
+          0.302
+        ],
+        [
+          568.15,
+          0.303
+        ],
+        [
+          573.3,
+          0.303
+        ],
+        [
+          578.46,
+          0.302
+        ],
+        [
+          583.62,
+          0.302
+        ],
+        [
+          588.76,
+          0.303
+        ],
+        [
+          593.91,
+          0.303
+        ],
+        [
+          599.05,
+          0.303
+        ],
+        [
+          604.2,
+          0.303
+        ],
+        [
+          609.35,
+          0.303
+        ],
+        [
+          614.5,
+          0.303
+        ],
+        [
+          619.66,
+          0.302
+        ],
+        [
+          624.86,
+          0.3
+        ],
+        [
+          630.02,
+          0.302
+        ],
+        [
+          635.16,
+          0.303
+        ],
+        [
+          640.27,
+          0.291
+        ],
+        [
+          645.27,
+          0.3
+        ],
+        [
+          650.43,
+          0.303
+        ],
+        [
+          655.57,
+          0.303
+        ],
+        [
+          660.72,
+          0.303
+        ],
+        [
+          665.92,
+          0.3
+        ],
+        [
+          671.07,
+          0.303
+        ],
+        [
+          676.21,
+          0.303
+        ],
+        [
+          681.38,
+          0.302
+        ],
+        [
+          686.54,
+          0.302
+        ],
+        [
+          691.69,
+          0.303
+        ],
+        [
+          696.88,
+          0.3
+        ],
+        [
+          702.04,
+          0.302
+        ],
+        [
+          707.18,
+          0.303
+        ],
+        [
+          712.34,
+          0.302
+        ],
+        [
+          717.51,
+          0.305
+        ],
+        [
+          722.66,
+          0.303
+        ],
+        [
+          727.81,
+          0.302
+        ],
+        [
+          732.97,
+          0.302
+        ],
+        [
+          738.12,
+          0.303
+        ],
+        [
+          743.29,
+          0.302
+        ],
+        [
+          748.44,
+          0.303
+        ],
+        [
+          753.61,
+          0.301
+        ],
+        [
+          758.76,
+          0.303
+        ],
+        [
+          763.92,
+          0.303
+        ],
+        [
+          769.09,
+          0.302
+        ],
+        [
+          774.23,
+          0.303
+        ],
+        [
+          779.39,
+          0.302
+        ],
+        [
+          784.56,
+          0.302
+        ],
+        [
+          789.72,
+          0.302
+        ],
+        [
+          794.87,
+          0.303
+        ],
+        [
+          800.04,
+          0.293
+        ],
+        [
+          805.19,
+          0.302
+        ],
+        [
+          810.35,
+          0.302
+        ],
+        [
+          815.48,
+          0.304
+        ],
+        [
+          820.62,
+          0.303
+        ],
+        [
+          825.79,
+          0.302
+        ],
+        [
+          830.93,
+          0.303
+        ],
+        [
+          836.09,
+          0.302
+        ],
+        [
+          841.24,
+          0.303
+        ],
+        [
+          846.43,
+          0.301
+        ],
+        [
+          851.6,
+          0.302
+        ],
+        [
+          856.75,
+          0.302
+        ],
+        [
+          861.91,
+          0.303
+        ],
+        [
+          867.07,
+          0.302
+        ],
+        [
+          872.21,
+          0.303
+        ],
+        [
+          877.37,
+          0.303
+        ],
+        [
+          882.51,
+          0.303
+        ],
+        [
+          887.68,
+          0.301
+        ],
+        [
+          892.83,
+          0.303
+        ],
+        [
+          898.0,
+          0.301
+        ],
+        [
+          903.15,
+          0.303
+        ],
+        [
+          908.31,
+          0.302
+        ],
+        [
+          913.48,
+          0.302
+        ],
+        [
+          918.62,
+          0.303
+        ],
+        [
+          923.81,
+          0.301
+        ],
+        [
+          928.96,
+          0.303
+        ],
+        [
+          934.1,
+          0.303
+        ],
+        [
+          939.24,
+          0.303
+        ],
+        [
+          944.39,
+          0.303
+        ],
+        [
+          949.56,
+          0.302
+        ],
+        [
+          954.73,
+          0.301
+        ],
+        [
+          959.91,
+          0.301
+        ],
+        [
+          965.07,
+          0.306
+        ],
+        [
+          970.23,
+          0.302
+        ],
+        [
+          975.41,
+          0.301
+        ],
+        [
+          980.58,
+          0.302
+        ],
+        [
+          985.74,
+          0.302
+        ],
+        [
+          990.9,
+          0.605
+        ],
+        [
+          995.92,
+          0.934
+        ],
+        [
+          1000.93,
+          1.526
+        ],
+        [
+          1005.93,
+          2.269
+        ],
+        [
+          1011.09,
+          2.227
+        ],
+        [
+          1016.2,
+          2.196
+        ],
+        [
+          1021.34,
+          2.165
+        ],
+        [
+          1026.48,
+          2.211
+        ],
+        [
+          1031.48,
+          2.225
+        ],
+        [
+          1036.6,
+          2.222
+        ],
+        [
+          1041.72,
+          2.07
+        ],
+        [
+          1046.72,
+          2.28
+        ],
+        [
+          1051.73,
+          1.94
+        ],
+        [
+          1056.84,
+          2.204
+        ],
+        [
+          1062.03,
+          2.287
+        ],
+        [
+          1067.03,
+          2.144
+        ],
+        [
+          1072.17,
+          2.17
+        ],
+        [
+          1077.3,
+          2.254
+        ],
+        [
+          1082.44,
+          2.213
+        ],
+        [
+          1087.62,
+          2.049
+        ],
+        [
+          1092.78,
+          2.251
+        ],
+        [
+          1097.91,
+          2.2
+        ],
+        [
+          1102.99,
+          1.428
+        ],
+        [
+          1108.14,
+          2.21
+        ],
+        [
+          1113.27,
+          2.206
+        ],
+        [
+          1118.44,
+          2.195
+        ],
+        [
+          1123.6,
+          2.192
+        ],
+        [
+          1128.67,
+          2.153
+        ],
+        [
+          1133.74,
+          1.994
+        ],
+        [
+          1138.8,
+          2.182
+        ],
+        [
+          1143.8,
+          2.292
+        ],
+        [
+          1148.96,
+          2.357
+        ],
+        [
+          1154.1,
+          2.404
+        ],
+        [
+          1159.25,
+          2.422
+        ],
+        [
+          1164.4,
+          2.45
+        ],
+        [
+          1169.4,
+          2.517
+        ],
+        [
+          1174.48,
+          2.351
+        ],
+        [
+          1179.52,
+          2.487
+        ],
+        [
+          1184.59,
+          2.461
+        ],
+        [
+          1189.74,
+          2.43
+        ],
+        [
+          1194.86,
+          2.415
+        ],
+        [
+          1200.1,
+          2.298
+        ],
+        [
+          1205.24,
+          2.247
+        ],
+        [
+          1210.36,
+          2.232
+        ],
+        [
+          1215.52,
+          2.201
+        ],
+        [
+          1220.6,
+          2.136
+        ],
+        [
+          1225.63,
+          2.217
+        ],
+        [
+          1230.69,
+          2.236
+        ],
+        [
+          1235.69,
+          2.181
+        ],
+        [
+          1240.87,
+          2.123
+        ],
+        [
+          1245.88,
+          2.188
+        ],
+        [
+          1250.95,
+          2.194
+        ],
+        [
+          1255.96,
+          2.292
+        ],
+        [
+          1261.1,
+          2.305
+        ],
+        [
+          1266.23,
+          2.261
+        ],
+        [
+          1271.37,
+          2.386
+        ],
+        [
+          1276.37,
+          2.461
+        ],
+        [
+          1281.5,
+          2.389
+        ],
+        [
+          1286.54,
+          2.466
+        ],
+        [
+          1291.61,
+          2.387
+        ],
+        [
+          1296.65,
+          2.463
+        ],
+        [
+          1301.69,
+          2.398
+        ],
+        [
+          1306.77,
+          2.384
+        ],
+        [
+          1311.9,
+          2.274
+        ],
+        [
+          1317.07,
+          2.238
+        ],
+        [
+          1322.16,
+          1.668
+        ],
+        [
+          1327.19,
+          1.788
+        ],
+        [
+          1332.2,
+          1.814
+        ]
+      ],
+      "stalls": 0,
+      "errors": [],
+      "redirect_chain": [],
+      "finished": "2026-12-03T20:31:04.851995+00:00",
+      "host": "esgf-node.ornl.gov"
+    },
+    {
+      "label": "ANL-GLOBUS_1GB",
+      "url": "https://g-52ba3.fd635.8443.data.globus.org/css03_data/CMIP6/CMIP/CCCma/CanESM5/historical/r1i1p2f1/Omon/thetao/gn/v20190429/thetao_Omon_CanESM5_historical_r1i1p2f1_gn_185001-186012.nc",
+      "started": "2026-12-03T20:31:08.176052+00:00",
+      "status": "verified",
+      "expected_sha256": "fa7c3a0a6cbe4aec8805fda48948972a0bc42aec4fdd065ff3c5b61763522ea6",
+      "computed_sha256": "fa7c3a0a6cbe4aec8805fda48948972a0bc42aec4fdd065ff3c5b61763522ea6",
+      "sha256_match": true,
+      "total_bytes": null,
+      "downloaded_bytes": 1110603079,
+      "completion_evidence": "sha256",
+      "network_offline": false,
+      "accept_ranges": true,
+      "resumes": 0,
+      "attempts": 1,
+      "wall_time_s": 134.37,
+      "active_transfer_s": 133.12191116700706,
+      "avg_rate_MBps": 7.956,
+      "first_connect_timings": {
+        "dns_s": 0.0044,
+        "tcp_connect_s": 0.0006,
+        "tls_handshake_s": 0.4199,
+        "tls_version": "TLSv1.3",
+        "peer_ip": "140.221.68.108",
+        "ttfb_s": 0.7945
+      },
+      "throughput_samples": [
+        [
+          6.46,
+          8.425
+        ],
+        [
+          11.46,
+          7.023
+        ],
+        [
+          16.46,
+          4.831
+        ],
+        [
+          21.46,
+          3.936
+        ],
+        [
+          26.46,
+          1.611
+        ],
+        [
+          31.46,
+          4.143
+        ],
+        [
+          36.46,
+          6.195
+        ],
+        [
+          41.46,
+          12.123
+        ],
+        [
+          46.46,
+          9.121
+        ],
+        [
+          51.47,
+          13.888
+        ],
+        [
+          56.47,
+          15.94
+        ],
+        [
+          61.47,
+          12.722
+        ],
+        [
+          66.47,
+          5.57
+        ],
+        [
+          71.48,
+          2.049
+        ],
+        [
+          76.48,
+          1.656
+        ],
+        [
+          81.48,
+          5.912
+        ],
+        [
+          86.48,
+          10.152
+        ],
+        [
+          91.48,
+          7.94
+        ],
+        [
+          96.48,
+          7.289
+        ],
+        [
+          101.48,
+          13.292
+        ],
+        [
+          106.48,
+          16.002
+        ],
+        [
+          111.48,
+          11.28
+        ],
+        [
+          116.63,
+          5.853
+        ],
+        [
+          121.63,
+          5.572
+        ],
+        [
+          126.63,
+          8.712
+        ],
+        [
+          131.63,
+          7.013
+        ]
+      ],
+      "stalls": 0,
+      "errors": [],
+      "redirect_chain": [],
+      "finished": "2026-12-03T20:33:22.561664+00:00",
+      "host": "g-52ba3.fd635.8443.data.globus.org"
+    },
+    {
+      "label": "NERSC-GLOBUS_1GB",
+      "url": "https://g-eba899.6b7bd8.0ec8.data.globus.org/css03_data/CMIP6/CMIP/CCCma/CanESM5/historical/r1i1p2f1/Omon/thetao/gn/v20190429/thetao_Omon_CanESM5_historical_r1i1p2f1_gn_185001-186012.nc",
+      "started": "2026-12-03T20:33:24.446964+00:00",
+      "status": "verified",
+      "expected_sha256": "fa7c3a0a6cbe4aec8805fda48948972a0bc42aec4fdd065ff3c5b61763522ea6",
+      "computed_sha256": "fa7c3a0a6cbe4aec8805fda48948972a0bc42aec4fdd065ff3c5b61763522ea6",
+      "sha256_match": true,
+      "total_bytes": null,
+      "downloaded_bytes": 1110603079,
+      "completion_evidence": "sha256",
+      "network_offline": false,
+      "accept_ranges": true,
+      "resumes": 0,
+      "attempts": 1,
+      "wall_time_s": 127.9,
+      "active_transfer_s": 126.46352833299898,
+      "avg_rate_MBps": 8.375,
+      "first_connect_timings": {
+        "dns_s": 0.0037,
+        "tcp_connect_s": 0.0007,
+        "tls_handshake_s": 0.3183,
+        "tls_version": "TLSv1.3",
+        "peer_ip": "128.55.200.27",
+        "ttfb_s": 1.0897
+      },
+      "throughput_samples": [
+        [
+          6.44,
+          10.982
+        ],
+        [
+          11.44,
+          9.735
+        ],
+        [
+          16.46,
+          6.431
+        ],
+        [
+          21.46,
+          4.094
+        ],
+        [
+          26.47,
+          7.481
+        ],
+        [
+          31.47,
+          8.684
+        ],
+        [
+          36.48,
+          8.593
+        ],
+        [
+          41.48,
+          9.095
+        ],
+        [
+          46.48,
+          9.428
+        ],
+        [
+          51.48,
+          6.251
+        ],
+        [
+          56.49,
+          5.539
+        ],
+        [
+          61.49,
+          11.865
+        ],
+        [
+          66.49,
+          9.299
+        ],
+        [
+          71.49,
+          2.573
+        ],
+        [
+          76.51,
+          4.032
+        ],
+        [
+          81.51,
+          7.182
+        ],
+        [
+          86.51,
+          11.564
+        ],
+        [
+          91.54,
+          7.946
+        ],
+        [
+          96.54,
+          7.912
+        ],
+        [
+          101.54,
+          14.008
+        ],
+        [
+          106.54,
+          10.63
+        ],
+        [
+          111.54,
+          7.134
+        ],
+        [
+          116.55,
+          7.212
+        ],
+        [
+          121.55,
+          12.943
+        ],
+        [
+          126.55,
+          9.343
+        ]
+      ],
+      "stalls": 0,
+      "errors": [],
+      "redirect_chain": [],
+      "finished": "2026-12-03T20:35:32.368656+00:00",
+      "host": "g-eba899.6b7bd8.0ec8.data.globus.org"
+    }
+  ],
+  "run_finished": "2026-12-03T20:35:32.393812+00:00"
+}
