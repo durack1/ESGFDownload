@@ -42,6 +42,7 @@ PJD  2 Dec 2026 - a redirect to a non-https location (IPSL: vesg.ipsl.upmc.fr
                   -> http://esgf.ipsl.fr) or any unexpected error now fails
                   that target and the run continues, rather than ending the
                   run with a traceback.
+PJD 15 Dec 2026 - catch https/http error more explicitly in logger
 
 TODO: add additional nodes - dataset counts below targeting
 experiment_id = historical
@@ -1201,6 +1202,21 @@ class AuthRequired(Exception):
     pass
 
 
+class HTTPStatusError(RuntimeError):
+    """The node answered, but with an HTTP error status instead of the file."""
+
+    def __init__(self, status, reason, body=b""):
+        self.status, self.reason = status, reason
+        super().__init__(f"HTTP {status} {reason}: {body[:200]!r}")
+
+
+# Statuses that mean "this request will not work", as opposed to "try again
+# later" (408, 429, 5xx). Retrying them with a long backoff only wastes time,
+# so a target is dropped once the node has given such an answer this often.
+HTTP_REFUSAL_STATUSES = {400, 401, 403, 404, 405, 410, 451}
+MAX_HTTP_REFUSALS = 2
+
+
 class UnsupportedRedirect(Exception):
     """A redirect we will not follow (non-https or empty Location)."""
 
@@ -1284,6 +1300,7 @@ def download_target(target, tmp_dir, progress_path=None):
     consecutive_fails = 0  # attempts in a row that gained zero bytes
     bytes_at_attempt_start = downloaded
     eof_probes = 0  # extra requests made only to confirm the end of the file
+    http_refusals = 0  # answers such as 403/404 that retrying will not fix
     host = urlsplit(url).hostname
 
     while result["attempts"] < MAX_ATTEMPTS:
@@ -1343,8 +1360,7 @@ def download_target(target, tmp_dir, progress_path=None):
             else:
                 body = resp.read(512)
                 conn.close()
-                raise RuntimeError(
-                    f"HTTP {resp.status} {resp.reason}: {body[:200]!r}")
+                raise HTTPStatusError(resp.status, resp.reason, body)
 
             # Determine total size
             clen = resp.getheader("Content-Length")
@@ -1589,7 +1605,24 @@ def download_target(target, tmp_dir, progress_path=None):
                 continue  # deadline reached while offline; loop top aborts
             else:
                 consecutive_fails += 1
-            notify(f"{type(e).__name__}; retrying in "
+            # Say what actually went wrong, not only the exception type.
+            if isinstance(e, HTTPStatusError):
+                why = f"HTTP {e.status} {e.reason}".strip()
+            else:
+                why = f"{type(e).__name__}: {e}"[:90]
+            if (isinstance(e, HTTPStatusError)
+                    and e.status in HTTP_REFUSAL_STATUSES):
+                http_refusals += 1
+                if http_refusals >= MAX_HTTP_REFUSALS:
+                    result["errors"].append(
+                        f"aborted: node answered {why} "
+                        f"{http_refusals} times; not retrying")
+                    log_progress("http_refused", status=e.status,
+                                 downloaded_bytes=downloaded)
+                    notify(f"{why}: the node will not serve this file; "
+                           "skipping this target")
+                    break
+            notify(f"{why}; retrying in "
                    f"{min(backoff, max(0.0, remaining)):.0f}s "
                    f"(attempt {result['attempts']}, "
                    f"{human_bytes(downloaded)} so far)")
